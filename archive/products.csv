@@ -1,0 +1,491 @@
+product,label,category,eol_means,page
+adonisjs,AdonisJS,framework,Security Support,https://endoflife.date/adonisjs
+akeneo-pim,Akeneo PIM,server-app,Support,https://endoflife.date/akeneo-pim
+alibaba-ack,Alibaba ACK,service,End of Support,https://endoflife.date/alibaba-ack
+alibaba-dragonwell,Alibaba Dragonwell,lang,Security Support,https://endoflife.date/alibaba-dragonwell
+almalinux,AlmaLinux OS,os,Security Support,https://endoflife.date/almalinux
+alpine-linux,Alpine Linux,os,Security Support,https://endoflife.date/alpine-linux
+amazon-aurora-mysql,Amazon Aurora MySQL,service,Security Support,https://endoflife.date/amazon-aurora-mysql
+amazon-aurora-postgresql,Amazon Aurora PostgreSQL,service,Security Support,https://endoflife.date/amazon-aurora-postgresql
+amazon-cdk,Amazon CDK,framework,Security Support,https://endoflife.date/amazon-cdk
+amazon-corretto,Amazon Corretto,lang,Security Support,https://endoflife.date/amazon-corretto
+amazon-documentdb,Amazon DocumentDB,service,Standard Support,https://endoflife.date/amazon-documentdb
+amazon-eks,Amazon EKS,service,End of Support,https://endoflife.date/amazon-eks
+amazon-elasticache-redis,Amazon ElastiCache for Redis OSS,service,Standard Support,https://endoflife.date/amazon-elasticache-redis
+amazon-elasticsearch,Amazon Elasticsearch,service,Standard Support,https://endoflife.date/amazon-elasticsearch
+amazon-glue,Amazon Glue,service,Security Support,https://endoflife.date/amazon-glue
+amazon-linux,Amazon Linux,os,Security Support,https://endoflife.date/amazon-linux
+amazon-mq-activemq,Amazon MQ for ActiveMQ,service,Security Support,https://endoflife.date/amazon-mq-activemq
+amazon-mq-rabbitmq,Amazon MQ for RabbitMQ,service,Security Support,https://endoflife.date/amazon-mq-rabbitmq
+amazon-msk,Amazon MSK,service,Support,https://endoflife.date/amazon-msk
+amazon-neptune,Amazon Neptune,service,Security Support,https://endoflife.date/amazon-neptune
+amazon-opensearch,Amazon OpenSearch,service,Standard Support,https://endoflife.date/amazon-opensearch
+amazon-rds-mariadb,Amazon RDS for MariaDB,service,Security Support,https://endoflife.date/amazon-rds-mariadb
+amazon-rds-mysql,Amazon RDS for MySQL,service,Security Support,https://endoflife.date/amazon-rds-mysql
+amazon-rds-postgresql,Amazon RDS for PostgreSQL,service,Security Support,https://endoflife.date/amazon-rds-postgresql
+android,Android OS,os,Security Support,https://endoflife.date/android
+angular,Angular,framework,Security Support,https://endoflife.date/angular
+angularjs,AngularJS,framework,Support,https://endoflife.date/angularjs
+ansible,Ansible,app,Supported,https://endoflife.date/ansible
+ansible-core,Ansible-core,framework,Supported,https://endoflife.date/ansible-core
+ant,Apache Ant,app,Security Support,https://endoflife.date/ant
+antix,antiX Linux,os,Security Support,https://endoflife.date/antix
+apache-activemq,Apache ActiveMQ Classic,server-app,Support,https://endoflife.date/apache-activemq
+apache-airflow,Apache Airflow,framework,Limited Support,https://endoflife.date/apache-airflow
+apache-apisix,Apache APISIX,server-app,Security Support,https://endoflife.date/apache-apisix
+apache-artemis,Apache Artemis,server-app,Security Support,https://endoflife.date/apache-artemis
+apache-camel,Apache Camel,framework,Bug and Security Fixes,https://endoflife.date/apache-camel
+apache-cassandra,Apache Cassandra,database,Security Support,https://endoflife.date/apache-cassandra
+apache-celeborn,Apache Celeborn,server-app,Security Support,https://endoflife.date/apache-celeborn
+apache-couchdb,Apache CouchDB,database,Security Support,https://endoflife.date/apache-couchdb
+apache-flink,Apache Flink,server-app,Security Support,https://endoflife.date/apache-flink
+apache-groovy,Apache Groovy,lang,Bug and Security Fixes,https://endoflife.date/apache-groovy
+apache-hadoop,Apache Hadoop,database,Support,https://endoflife.date/apache-hadoop
+apache-hop,Apache Hop,app,Support,https://endoflife.date/apache-hop
+apache-http-server,Apache HTTP Server,server-app,Security Support,https://endoflife.date/apache-http-server
+apache-kafka,Apache Kafka,server-app,Support,https://endoflife.date/apache-kafka
+apache-lucene,Apache Lucene,framework,Security Support,https://endoflife.date/apache-lucene
+apache-maven,Apache Maven,app,Support,https://endoflife.date/apache-maven
+apache-nifi,Apache NiFi,server-app,Support,https://endoflife.date/apache-nifi
+apache-pulsar,Apache Pulsar,server-app,Active Support,https://endoflife.date/apache-pulsar
+apache-spark,Apache Spark,server-app,Support,https://endoflife.date/apache-spark
+apache-struts,Apache Struts,framework,Support,https://endoflife.date/apache-struts
+apache-subversion,Apache Subversion,server-app,Support,https://endoflife.date/apache-subversion
+api-platform,API Platform,framework,Security Support,https://endoflife.date/api-platform
+apple-watch,Apple Watch,device,Supported,https://endoflife.date/apple-watch
+arangodb,ArangoDB,database,Security Support,https://endoflife.date/arangodb
+argo-cd,Argo CD,server-app,Support,https://endoflife.date/argo-cd
+argo-workflows,Argo Workflows,server-app,Supported,https://endoflife.date/argo-workflows
+artifactory,Artifactory,server-app,Support,https://endoflife.date/artifactory
+authentik,authentik,server-app,Supported,https://endoflife.date/authentik
+aws-lambda,AWS Lambda,service,Deprecated Support,https://endoflife.date/aws-lambda
+azul-zulu,Azul Zulu,lang,Support,https://endoflife.date/azul-zulu
+azure-database-for-mysql,Azure Database for MySQL,service,Standard Support,https://endoflife.date/azure-database-for-mysql
+azure-database-for-postgresql,Azure Database for PostgreSQL,service,Security Support,https://endoflife.date/azure-database-for-postgresql
+azure-devops-server,Azure DevOps Server,server-app,Security Support,https://endoflife.date/azure-devops-server
+azure-kubernetes-service,Azure Kubernetes Service,service,Support,https://endoflife.date/azure-kubernetes-service
+backdrop,Backdrop,server-app,Security Support,https://endoflife.date/backdrop
+bamboo,Bamboo,server-app,Support,https://endoflife.date/bamboo
+bazel,Bazel,app,Security Support,https://endoflife.date/bazel
+beats,Elastic Beats,server-app,Support,https://endoflife.date/beats
+behat,Behat,framework,Security Support,https://endoflife.date/behat
+bellsoft-liberica,Bellsoft Liberica JDK,lang,Public support,https://endoflife.date/bellsoft-liberica
+big-ip,BIG-IP,os,End of Technical Support,https://endoflife.date/big-ip
+bigbluebutton,BigBlueButton,server-app,Security Support,https://endoflife.date/bigbluebutton
+bind-9,BIND 9,server-app,Security Support,https://endoflife.date/bind-9
+bitbucket,Bitbucket,server-app,Support,https://endoflife.date/bitbucket
+bitcoin-core,Bitcoin Core,server-app,Security Support,https://endoflife.date/bitcoin-core
+blender,Blender,app,Critical bug fixes,https://endoflife.date/blender
+bootstrap,Bootstrap,framework,Critical Support,https://endoflife.date/bootstrap
+boundary,Hashicorp Boundary,server-app,Security Support,https://endoflife.date/boundary
+bun,Bun,framework,Security Support,https://endoflife.date/bun
+cachet,Cachet,server-app,Security Support,https://endoflife.date/cachet
+caddy,Caddy,server-app,Security Support,https://endoflife.date/caddy
+cakephp,CakePHP,framework,Security Support,https://endoflife.date/cakephp
+calico,Calico,server-app,Security Support,https://endoflife.date/calico
+centos,CentOS,os,Security Support,https://endoflife.date/centos
+centos-stream,CentOS Stream,os,Security Support,https://endoflife.date/centos-stream
+centreon,Centreon,server-app,OSS Support,https://endoflife.date/centreon
+ceph,Ceph,server-app,Security Support,https://endoflife.date/ceph
+cert-manager,cert-manager,app,Support,https://endoflife.date/cert-manager
+cfengine,CFEngine,app,Supported,https://endoflife.date/cfengine
+checkmk,Checkmk,server-app,Security Support,https://endoflife.date/checkmk
+chef-infra-client,Chef Infra Client,app,Security Support,https://endoflife.date/chef-infra-client
+chef-infra-server,Chef Infra Server,server-app,Security Support,https://endoflife.date/chef-infra-server
+chef-inspec,Chef InSpec,app,Security Support,https://endoflife.date/chef-inspec
+chef-supermarket,Chef Supermarket,server-app,Security Support,https://endoflife.date/chef-supermarket
+chef-workstation,Chef Workstation,app,Security Support,https://endoflife.date/chef-workstation
+chrome,Google Chrome,app,Security Support,https://endoflife.date/chrome
+chromecast,Google Chromecast,device,Security Support,https://endoflife.date/chromecast
+cilium,Cilium,server-app,Maintenance Support,https://endoflife.date/cilium
+cisco-ios-xe,Cisco IOS XE,os,Security Support,https://endoflife.date/cisco-ios-xe
+citrix-vad,Citrix Virtual Apps and Desktops,app,Security Support,https://endoflife.date/citrix-vad
+ckeditor,CKEditor,framework,Support,https://endoflife.date/ckeditor
+clamav,ClamAV,app,Security Support,https://endoflife.date/clamav
+claude,Anthropic Claude,service,Deprecated support,https://endoflife.date/claude
+clear-linux,Clear Linux,os,Security Support,https://endoflife.date/clear-linux
+clickhouse,ClickHouse,database,Support,https://endoflife.date/clickhouse
+cloud-sql-auth-proxy,Cloud SQL Auth Proxy,app,Maintenance,https://endoflife.date/cloud-sql-auth-proxy
+cnspec,cnspec,app,Security Support,https://endoflife.date/cnspec
+cockroachdb,CockroachDB,database,Assistance Support,https://endoflife.date/cockroachdb
+coder,Coder,server-app,Security Support,https://endoflife.date/coder
+coldfusion,Adobe ColdFusion,server-app,Core Support,https://endoflife.date/coldfusion
+commvault,Commvault,app,Security Support,https://endoflife.date/commvault
+composer,Composer,app,Security Support,https://endoflife.date/composer
+concrete-cms,Concrete CMS,server-app,Support,https://endoflife.date/concrete-cms
+confluence,Confluence,server-app,Support,https://endoflife.date/confluence
+consul,Hashicorp Consul,server-app,Security Support,https://endoflife.date/consul
+containerd,containerd,app,Extended Support,https://endoflife.date/containerd
+contao,Contao,server-app,Security Support,https://endoflife.date/contao
+contour,Contour,server-app,Bug and Security Fixes,https://endoflife.date/contour
+controlm,Control-M,server-app,Limited Support,https://endoflife.date/controlm
+cortex-xdr,Palo Alto Networks Cortex XDR agent,app,Support Status,https://endoflife.date/cortex-xdr
+cos,Google Container-Optimized OS (COS),os,Support Status,https://endoflife.date/cos
+couchbase-server,Couchbase Server,database,Full Maintenance,https://endoflife.date/couchbase-server
+craft-cms,Craft CMS,server-app,Security Support,https://endoflife.date/craft-cms
+dapr,Dapr,server-app,Security Support,https://endoflife.date/dapr
+dbt-core,dbt Core,app,Critical Support,https://endoflife.date/dbt-core
+dce,DaoCloud Enterprise,server-app,Standard Support,https://endoflife.date/dce
+debian,Debian,os,Debian LTS,https://endoflife.date/debian
+deno,Deno,framework,Security Support,https://endoflife.date/deno
+dependency-track,Dependency-Track,server-app,Security Support,https://endoflife.date/dependency-track
+devuan,Devuan,os,Security Support,https://endoflife.date/devuan
+discourse,Discourse,server-app,Support,https://endoflife.date/discourse
+django,Django,framework,Security Support,https://endoflife.date/django
+docker-engine,Docker Engine,app,Security Support,https://endoflife.date/docker-engine
+dotnet,Microsoft .NET,framework,Support Status,https://endoflife.date/dotnet
+dotnetfx,Microsoft .NET Framework,framework,Support Status,https://endoflife.date/dotnetfx
+dovecot,Dovecot,server-app,Security Support,https://endoflife.date/dovecot
+dropwizard,Dropwizard,framework,Support,https://endoflife.date/dropwizard
+drupal,Drupal,server-app,Security Support,https://endoflife.date/drupal
+drush,Drush,app,Support,https://endoflife.date/drush
+duckdb,DuckDB,database,Support Status,https://endoflife.date/duckdb
+eclipse-jetty,Eclipse Jetty,server-app,Security Support,https://endoflife.date/eclipse-jetty
+eclipse-temurin,Eclipse Temurin,lang,Security Support,https://endoflife.date/eclipse-temurin
+elasticsearch,Elasticsearch,database,Support,https://endoflife.date/elasticsearch
+electron,Electron,framework,Supported,https://endoflife.date/electron
+elixir,Elixir,lang,Security Support,https://endoflife.date/elixir
+emberjs,Ember,framework,Security Support,https://endoflife.date/emberjs
+envoy,Envoy,server-app,Security Support,https://endoflife.date/envoy
+erlang,Erlang,lang,Security Support,https://endoflife.date/erlang
+eslint,ESLint,app,Maintenance Support,https://endoflife.date/eslint
+esxi,VMware ESXi,os,General Support,https://endoflife.date/esxi
+etcd,etcd,database,Security Support,https://endoflife.date/etcd
+eurolinux,EuroLinux,os,Security Support,https://endoflife.date/eurolinux
+exim,Exim,server-app,Security Support,https://endoflife.date/exim
+express,Express,framework,Security Support,https://endoflife.date/express
+external-dns,ExternalDNS,server-app,Support,https://endoflife.date/external-dns
+fairphone,Fairphone,device,Security Updates,https://endoflife.date/fairphone
+fedora,Fedora Linux,os,Security Support,https://endoflife.date/fedora
+ffmpeg,FFmpeg,framework,Supported,https://endoflife.date/ffmpeg
+filemaker,FileMaker Platform,app,Support,https://endoflife.date/filemaker
+firefox,Firefox,app,Security Support,https://endoflife.date/firefox
+fluent-bit,Fluent Bit,server-app,Support,https://endoflife.date/fluent-bit
+flux,Flux,server-app,Support,https://endoflife.date/flux
+font-awesome,Font Awesome,framework,Security Support,https://endoflife.date/font-awesome
+foreman,Foreman,server-app,Security Support,https://endoflife.date/foreman
+forgejo,Forgejo,server-app,Security Support,https://endoflife.date/forgejo
+fortios,FortiOS,os,End of Support,https://endoflife.date/fortios
+foundationdb,FoundationDB,database,Security Support,https://endoflife.date/foundationdb
+freebsd,FreeBSD,os,Security Support,https://endoflife.date/freebsd
+freedesktop-sdk,Freedesktop SDK,framework,Security Support,https://endoflife.date/freedesktop-sdk
+gatekeeper,Gatekeeper,server-app,Support,https://endoflife.date/gatekeeper
+geoserver,GeoServer,server-app,Security Support,https://endoflife.date/geoserver
+gerrit,Gerrit,server-app,Support,https://endoflife.date/gerrit
+ghc,Glasgow Haskell Compiler (GHC),lang,Recommended for use,https://endoflife.date/ghc
+git,Git,app,Security Support,https://endoflife.date/git
+github-actions-runner-images,GitHub Actions Runner Images,service,Deprecated support,https://endoflife.date/github-actions-runner-images
+gitlab,GitLab,server-app,Maintenance Support,https://endoflife.date/gitlab
+gitlab-runner,GitLab Runner,server-app,Maintenance Support,https://endoflife.date/gitlab-runner
+gleam,Gleam,lang,Support,https://endoflife.date/gleam
+go,Go,lang,Supported,https://endoflife.date/go
+goaccess,GoAccess,app,Security Support,https://endoflife.date/goaccess
+godot,Godot,app,"Critical, Security and Platform support",https://endoflife.date/godot
+google-kubernetes-engine,Google Kubernetes Engine,service,Standard Support,https://endoflife.date/google-kubernetes-engine
+google-nexus,Google Nexus,device,Security Updates,https://endoflife.date/google-nexus
+gorilla,Gorilla Toolkit,framework,Support,https://endoflife.date/gorilla
+graalvm-ce,GraalVM Community Edition,lang,Security Support,https://endoflife.date/graalvm-ce
+gradle,Gradle,app,Critical Bug and Security Fixes,https://endoflife.date/gradle
+grafana,Grafana,server-app,Security Support,https://endoflife.date/grafana
+grafana-loki,Grafana Loki,server-app,Security Support,https://endoflife.date/grafana-loki
+grails,Apache Grails Framework,framework,Active Maintenance,https://endoflife.date/grails
+graylog,Graylog,server-app,Support,https://endoflife.date/graylog
+greenlight,Greenlight,server-app,Security Support,https://endoflife.date/greenlight
+grumphp,GrumPHP,framework,Security Support,https://endoflife.date/grumphp
+grunt,Grunt,app,Community Support,https://endoflife.date/grunt
+gstreamer,GStreamer,framework,Supported,https://endoflife.date/gstreamer
+guzzle,Guzzle,framework,Security Support,https://endoflife.date/guzzle
+haproxy,HAProxy,server-app,Security Support,https://endoflife.date/haproxy
+haproxy-ingress,HAProxy Ingress,server-app,Support,https://endoflife.date/haproxy-ingress
+harbor,Harbor,server-app,Support,https://endoflife.date/harbor
+hashicorp-packer,Hashicorp Packer,server-app,Standard Maintenance,https://endoflife.date/hashicorp-packer
+hashicorp-vault,Hashicorp Vault,server-app,Standard Maintenance,https://endoflife.date/hashicorp-vault
+hbase,Apache HBase,database,Service Status,https://endoflife.date/hbase
+heroku-postgres,Heroku Postgres,service,Forced upgrades,https://endoflife.date/heroku-postgres
+hibernate-orm,Hibernate ORM,framework,Stable support,https://endoflife.date/hibernate-orm
+horizon,Omnissa Horizon,app,General Support,https://endoflife.date/horizon
+ibm-aix,IBM AIX,os,End of Service Pack Support (EoSPS),https://endoflife.date/ibm-aix
+ibm-db2,IBM Db2,database,Security Support,https://endoflife.date/ibm-db2
+ibm-i,IBM iSeries,os,End of Service Pack Support (EoSPS),https://endoflife.date/ibm-i
+ibm-mq,IBM MQ,server-app,Support,https://endoflife.date/ibm-mq
+ibm-semeru-runtime,IBM Semeru Runtime,lang,End of Service (EOS),https://endoflife.date/ibm-semeru-runtime
+icinga,Icinga,server-app,Security Support,https://endoflife.date/icinga
+icinga-web,Icinga Web,server-app,Security Support,https://endoflife.date/icinga-web
+idl,IDL,lang,Security Support,https://endoflife.date/idl
+influxdb,InfluxDB,server-app,Security Support,https://endoflife.date/influxdb
+intel-processors,Intel Processors,device,Active Support,https://endoflife.date/intel-processors
+internet-explorer,Internet Explorer,app,Security and technical support,https://endoflife.date/internet-explorer
+ionic,Ionic Framework,framework,Maintenance,https://endoflife.date/ionic
+ios,Apple iOS,os,Security Support,https://endoflife.date/ios
+ipad,Apple iPad,device,Supported,https://endoflife.date/ipad
+ipados,Apple iPadOS,os,Security Support,https://endoflife.date/ipados
+iphone,Apple iPhone,device,Supported,https://endoflife.date/iphone
+isc-dhcp,ISC DHCP,server-app,Support,https://endoflife.date/isc-dhcp
+istio,Istio,server-app,Security Support,https://endoflife.date/istio
+jaeger,Jaeger,app,Security Support,https://endoflife.date/jaeger
+jekyll,Jekyll,app,Active Maintenance,https://endoflife.date/jekyll
+jenkins,Jenkins,server-app,Support,https://endoflife.date/jenkins
+jfrog-xray,JFrog Xray,server-app,Support,https://endoflife.date/jfrog-xray
+jhipster,JHipster,app,Supported,https://endoflife.date/jhipster
+jira-service-management,Jira Service Management,server-app,Support,https://endoflife.date/jira-service-management
+jira-software,Jira Software,server-app,Support,https://endoflife.date/jira-software
+joomla,Joomla!,server-app,Security Support,https://endoflife.date/joomla
+jquery,jQuery,framework,Security Support,https://endoflife.date/jquery
+jquery-ui,jQuery UI,framework,Security Support,https://endoflife.date/jquery-ui
+jreleaser,JReleaser,app,Security Support,https://endoflife.date/jreleaser
+jruby,JRuby,lang,Support,https://endoflife.date/jruby
+julia,Julia,lang,Security Support,https://endoflife.date/julia
+karpenter,Karpenter,server-app,Support,https://endoflife.date/karpenter
+kde-plasma,KDE Plasma,os,Critical bug fixes,https://endoflife.date/kde-plasma
+keda,KEDA,server-app,Support,https://endoflife.date/keda
+keycloak,Keycloak,server-app,Supported,https://endoflife.date/keycloak
+kiali,Kiali,server-app,Security Support,https://endoflife.date/kiali
+kibana,Kibana,server-app,Support,https://endoflife.date/kibana
+kindle,Amazon Kindle,device,Security Support,https://endoflife.date/kindle
+kirby,Kirby,server-app,Security Support,https://endoflife.date/kirby
+knative,Knative,server-app,Support,https://endoflife.date/knative
+kong-gateway,Kong Gateway,server-app,Support,https://endoflife.date/kong-gateway
+kotlin,Kotlin,lang,Security Support,https://endoflife.date/kotlin
+kubernetes,Kubernetes,server-app,Maintenance Support,https://endoflife.date/kubernetes
+kubernetes-csi-node-driver-registrar,Kubernetes CSI Node Driver Registrar,server-app,Support,https://endoflife.date/kubernetes-csi-node-driver-registrar
+kubernetes-node-feature-discovery,Kubernetes Node Feature Discovery,server-app,Support,https://endoflife.date/kubernetes-node-feature-discovery
+kuma,Kuma,server-app,Support,https://endoflife.date/kuma
+kyverno,Kyverno,server-app,Support,https://endoflife.date/kyverno
+laravel,Laravel,framework,Security Support,https://endoflife.date/laravel
+ldap-account-manager,LDAP Account Manager,server-app,Security Support,https://endoflife.date/ldap-account-manager
+libreoffice,LibreOffice,app,Support Status,https://endoflife.date/libreoffice
+lineageos,LineageOS,os,Security Support,https://endoflife.date/lineageos
+linux,Linux Kernel,os,Security Support,https://endoflife.date/linux
+linuxmint,Linux Mint,os,Security Support,https://endoflife.date/linuxmint
+liquibase,Liquibase,framework,Security Support,https://endoflife.date/liquibase
+liquibase-secure,Liquibase Secure,framework,Technical Support,https://endoflife.date/liquibase-secure
+livewire,Livewire,framework,Support,https://endoflife.date/livewire
+log4j,Apache Log4j,framework,Supported,https://endoflife.date/log4j
+logstash,Logstash,server-app,Support,https://endoflife.date/logstash
+longhorn,Longhorn,server-app,Support,https://endoflife.date/longhorn
+looker,Looker,server-app,Support Status,https://endoflife.date/looker
+lua,Lua,lang,Support,https://endoflife.date/lua
+macos,Apple macOS,os,Service Status,https://endoflife.date/macos
+mageia,Mageia,os,Supported,https://endoflife.date/mageia
+magento,Magento,server-app,Security maintenance,https://endoflife.date/magento
+mandrel,Mandrel,lang,Maintenance,https://endoflife.date/mandrel
+mariadb,MariaDB,database,Community support,https://endoflife.date/mariadb
+mastodon,Mastodon,server-app,Support,https://endoflife.date/mastodon
+matomo,Matomo,server-app,Long Term Support,https://endoflife.date/matomo
+mattermost,Mattermost,server-app,Security Support,https://endoflife.date/mattermost
+mautic,Mautic,server-app,Security Support,https://endoflife.date/mautic
+mediawiki,MediaWiki,server-app,End-of-Life,https://endoflife.date/mediawiki
+meilisearch,Meilisearch,server-app,Security Support,https://endoflife.date/meilisearch
+memcached,Memcached,database,Security Support,https://endoflife.date/memcached
+metabase,Metabase,server-app,Security Support,https://endoflife.date/metabase
+metallb,MetalLB,server-app,Security Support,https://endoflife.date/metallb
+micronaut,Micronaut Framework,framework,Active Maintenance,https://endoflife.date/micronaut
+microsoft-build-of-openjdk,Microsoft Build of OpenJDK,lang,Security Support,https://endoflife.date/microsoft-build-of-openjdk
+mongodb,MongoDB Server,database,Security Support,https://endoflife.date/mongodb
+moodle,Moodle,server-app,Security Support,https://endoflife.date/moodle
+motorola-mobility,Motorola Mobility,device,Security Updates,https://endoflife.date/motorola-mobility
+msexchange,Microsoft Exchange,server-app,Security Support,https://endoflife.date/msexchange
+mssqlserver,Microsoft SQL Server,database,Security Support,https://endoflife.date/mssqlserver
+mulesoft-runtime,Mule Runtime,server-app,Extended Support,https://endoflife.date/mulesoft-runtime
+mxlinux,MX Linux,os,Security Support,https://endoflife.date/mxlinux
+mysql,MySQL,database,Extended Support,https://endoflife.date/mysql
+neo4j,Neo4j,database,Support Status,https://endoflife.date/neo4j
+neos,Neos,server-app,Security Support,https://endoflife.date/neos
+nestjs,NestJS,framework,Security Support,https://endoflife.date/nestjs
+netapp-ontap,NetApp ONTAP,os,Full Support,https://endoflife.date/netapp-ontap
+netbackup-appliance-os,NetBackup Appliance OS,os,Primary Support,https://endoflife.date/netbackup-appliance-os
+netbsd,NetBSD,os,Security Support,https://endoflife.date/netbsd
+nextcloud,Nextcloud,server-app,Security Support,https://endoflife.date/nextcloud
+nextjs,Next.js,framework,Maintenance LTS,https://endoflife.date/nextjs
+nexus,Nexus Repository,server-app,Extended Maintenance,https://endoflife.date/nexus
+nginx,nginx,server-app,Security Support,https://endoflife.date/nginx
+nix,nix,app,Security Support,https://endoflife.date/nix
+nixos,NixOS,os,Security Support,https://endoflife.date/nixos
+nodejs,Node.js,framework,Security Support,https://endoflife.date/nodejs
+nokia,Nokia Mobile,device,Security Support,https://endoflife.date/nokia
+nomad,Nomad,server-app,Security Support,https://endoflife.date/nomad
+notepad-plus-plus,Notepad++,app,Security Support,https://endoflife.date/notepad-plus-plus
+numpy,NumPy,framework,Security Support,https://endoflife.date/numpy
+nura,Nura,os,Security Support,https://endoflife.date/nura
+nutanix-aos,Nutanix AOS,os,End of Support Life,https://endoflife.date/nutanix-aos
+nutanix-files,Nutanix Files,server-app,End of Support Life,https://endoflife.date/nutanix-files
+nutanix-prism,Nutanix Prism Central,server-app,End of Support Life,https://endoflife.date/nutanix-prism
+nuxt,Nuxt,framework,Maintenance Support,https://endoflife.date/nuxt
+nvidia,NVIDIA Driver,app,Security Support,https://endoflife.date/nvidia
+nvidia-gpu,NVIDIA GPUs,device,Security Support,https://endoflife.date/nvidia-gpu
+nvm,nvm,app,Community Support,https://endoflife.date/nvm
+office,Microsoft Office,app,Security Support,https://endoflife.date/office
+oneplus,OnePlus,device,Security Updates,https://endoflife.date/oneplus
+oniguruma,Oniguruma,framework,Support,https://endoflife.date/oniguruma
+openai-api-models,OpenAI API Models,service,Deprecated support,https://endoflife.date/openai-api-models
+openbao,OpenBao,server-app,Standard Maintenance,https://endoflife.date/openbao
+openbsd,OpenBSD,os,Security Support,https://endoflife.date/openbsd
+openjdk-builds-from-oracle,OpenJDK builds from Oracle,lang,Security Support,https://endoflife.date/openjdk-builds-from-oracle
+opensearch,OpenSearch,database,Maintenance Support,https://endoflife.date/opensearch
+openssl,OpenSSL,framework,Supported,https://endoflife.date/openssl
+opensuse,openSUSE,os,End of Life,https://endoflife.date/opensuse
+opentofu,OpenTofu,app,Security Support,https://endoflife.date/opentofu
+openvpn,OpenVPN,app,Security Support,https://endoflife.date/openvpn
+openwrt,OpenWrt,os,Security Support,https://endoflife.date/openwrt
+openzfs,OpenZFS,app,LTS support,https://endoflife.date/openzfs
+opnsense,OPNsense,server-app,Security Support,https://endoflife.date/opnsense
+oracle-apex,Oracle APEX,framework,Security Support,https://endoflife.date/oracle-apex
+oracle-database,Oracle Database,database,Premier Support,https://endoflife.date/oracle-database
+oracle-graalvm,Oracle GraalVM,lang,Premier Support,https://endoflife.date/oracle-graalvm
+oracle-jdk,Oracle JDK,lang,Premier Support,https://endoflife.date/oracle-jdk
+oracle-linux,Oracle Linux,os,Basic/Premier Support,https://endoflife.date/oracle-linux
+oracle-solaris,Oracle Solaris,os,Premier Support,https://endoflife.date/oracle-solaris
+otobo,OTOBO,server-app,Security Support,https://endoflife.date/otobo
+ovirt,oVirt,server-app,Security Support,https://endoflife.date/ovirt
+pangp,Palo Alto Networks GlobalProtect App,app,End-of-life Date,https://endoflife.date/pangp
+panos,Palo Alto Networks PAN-OS,os,End-of-life Date,https://endoflife.date/panos
+pci-dss,PCI-DSS,standard,Acceptance,https://endoflife.date/pci-dss
+perl,Perl,lang,Critical security patches,https://endoflife.date/perl
+pgadmin,pgAdmin,server-app,Supported,https://endoflife.date/pgadmin
+phoenix-framework,Phoenix Framework,framework,Security Support,https://endoflife.date/phoenix-framework
+photon,VMware Photon,os,Security Support,https://endoflife.date/photon
+php,PHP,lang,Security Support,https://endoflife.date/php
+phpbb,phpBB,server-app,Security Support,https://endoflife.date/phpbb
+phpmyadmin,phpMyAdmin,server-app,Security Support,https://endoflife.date/phpmyadmin
+pigeonhole,Pigeonhole,server-app,Security Support,https://endoflife.date/pigeonhole
+pixel,Google Pixel,device,Security Updates,https://endoflife.date/pixel
+pixel-watch,Google Pixel Watch,device,Security Updates,https://endoflife.date/pixel-watch
+plesk,Plesk,server-app,Support,https://endoflife.date/plesk
+plone,Plone,server-app,Security Support,https://endoflife.date/plone
+pnpm,pnpm,app,Support,https://endoflife.date/pnpm
+podman,Podman,app,Security Support,https://endoflife.date/podman
+pop-os,Pop!_OS,os,General Support,https://endoflife.date/pop-os
+postfix,Postfix,server-app,Security Support,https://endoflife.date/postfix
+postgresql,PostgreSQL,database,Support Status,https://endoflife.date/postgresql
+postmarketos,postmarketOS,os,Security Support,https://endoflife.date/postmarketos
+powershell,Microsoft PowerShell,lang,Support Status,https://endoflife.date/powershell
+privatebin,PrivateBin,server-app,Security Support,https://endoflife.date/privatebin
+proftpd,ProFTPD,server-app,Maintenance Support,https://endoflife.date/proftpd
+prometheus,Prometheus,server-app,Security Support,https://endoflife.date/prometheus
+protractor,Protractor,framework,Community Support,https://endoflife.date/protractor
+proxmox-backup-server,Proxmox Backup Server,server-app,Security Support,https://endoflife.date/proxmox-backup-server
+proxmox-datacenter-manager,Proxmox Datacenter Manager,server-app,Security Support,https://endoflife.date/proxmox-datacenter-manager
+proxmox-mail-gateway,Proxmox Mail Gateway,server-app,Security Support,https://endoflife.date/proxmox-mail-gateway
+proxmox-ve,Proxmox VE,os,Security Support,https://endoflife.date/proxmox-ve
+puppet,Puppet,server-app,Supported,https://endoflife.date/puppet
+python,Python,lang,Security Support,https://endoflife.date/python
+qt,Qt,framework,OSS support,https://endoflife.date/qt
+quarkus-framework,Quarkus,framework,Support,https://endoflife.date/quarkus-framework
+quasar,Quasar,framework,LTS support,https://endoflife.date/quasar
+rabbitmq,RabbitMQ,server-app,Community Support,https://endoflife.date/rabbitmq
+rails,Ruby on Rails,framework,Security Support,https://endoflife.date/rails
+rancher,Rancher,server-app,Limited Support,https://endoflife.date/rancher
+raspberry-pi,Raspberry Pi,device,Discontinued,https://endoflife.date/raspberry-pi
+react,React,framework,Security Support,https://endoflife.date/react
+react-native,React Native,framework,Security Support,https://endoflife.date/react-native
+red-hat-ansible-automation-platform,Red Hat Ansible Automation Platform,server-app,Maintenance Support 1,https://endoflife.date/red-hat-ansible-automation-platform
+red-hat-openshift,Red Hat OpenShift,server-app,Maintenance Support,https://endoflife.date/red-hat-openshift
+redhat-build-of-openjdk,Red Hat build of OpenJDK,lang,Full support,https://endoflife.date/redhat-build-of-openjdk
+redhat-jboss-eap,Red Hat JBoss Enterprise Application Platform,server-app,Maintenance Support,https://endoflife.date/redhat-jboss-eap
+redhat-satellite,Red Hat Satellite,server-app,Maintenance support,https://endoflife.date/redhat-satellite
+redis,Redis,database,Security Support,https://endoflife.date/redis
+redmine,Redmine,server-app,Security Support,https://endoflife.date/redmine
+renovate,Renovate CLI,app,Support,https://endoflife.date/renovate
+rhel,Red Hat Enterprise Linux,os,Maintenance Support,https://endoflife.date/rhel
+robo,Robo,framework,Security Support,https://endoflife.date/robo
+rocket-chat,Rocket.Chat,server-app,Support,https://endoflife.date/rocket-chat
+rocky-linux,Rocky Linux,os,Security Support,https://endoflife.date/rocky-linux
+ros,ROS,framework,End Of Life,https://endoflife.date/ros
+ros-2,ROS 2,framework,End Of Life,https://endoflife.date/ros-2
+roundcube,Roundcube Webmail,server-app,Security Support,https://endoflife.date/roundcube
+routeros,RouterOS,os,Security Support,https://endoflife.date/routeros
+rtpengine,rtpengine,server-app,Security Support,https://endoflife.date/rtpengine
+ruby,Ruby,lang,Support Status,https://endoflife.date/ruby
+rust,Rust,lang,Supported,https://endoflife.date/rust
+salt,Salt,server-app,CVE & Critical Support,https://endoflife.date/salt
+samba,Samba,server-app,Security Support,https://endoflife.date/samba
+samsung-galaxy-tab,Samsung Galaxy Tab,device,Security Updates,https://endoflife.date/samsung-galaxy-tab
+samsung-galaxy-watch,Samsung Galaxy Watch,device,Security Updates,https://endoflife.date/samsung-galaxy-watch
+samsung-mobile,Samsung Mobile,device,Security Updates,https://endoflife.date/samsung-mobile
+sapmachine,SapMachine,lang,Security Support,https://endoflife.date/sapmachine
+scala,Scala,lang,Maintenance Releases,https://endoflife.date/scala
+sharepoint,Microsoft SharePoint,server-app,Security Support,https://endoflife.date/sharepoint
+shopware,Shopware,server-app,Security Support,https://endoflife.date/shopware
+silverstripe,Silverstripe CMS,server-app,Security Support,https://endoflife.date/silverstripe
+slackware,Slackware Linux,os,Security Support,https://endoflife.date/slackware
+sles,SUSE Linux Enterprise Server,os,General Support,https://endoflife.date/sles
+sns-firmware,Stormshield Firmware,os,Lifecycle Support,https://endoflife.date/sns-firmware
+sns-hardware,Stormshield Firewall,device,Software Support,https://endoflife.date/sns-hardware
+sns-smc,Stormshield Management Center,os,Lifecycle Support,https://endoflife.date/sns-smc
+solr,Apache Solr,server-app,Security Support,https://endoflife.date/solr
+sonarqube-community,SonarQube Community Build,server-app,Support,https://endoflife.date/sonarqube-community
+sonarqube-server,SonarQube Server,server-app,Security Support,https://endoflife.date/sonarqube-server
+sony-xperia,Sony Xperia,device,Security Support,https://endoflife.date/sony-xperia
+sourcegraph,Sourcegraph,server-app,Support,https://endoflife.date/sourcegraph
+splunk,Splunk,server-app,Security Support,https://endoflife.date/splunk
+spring-boot,Spring Boot,framework,OSS support,https://endoflife.date/spring-boot
+spring-cloud,Spring Cloud,framework,OSS support,https://endoflife.date/spring-cloud
+spring-framework,Spring Framework,framework,OSS support,https://endoflife.date/spring-framework
+spring-security,Spring Security,framework,OSS support,https://endoflife.date/spring-security
+sqlite,SQLite,database,Support Status,https://endoflife.date/sqlite
+squid,Squid,server-app,Security Support,https://endoflife.date/squid
+statamic,Statamic,server-app,Security Support,https://endoflife.date/statamic
+steamos,SteamOS,os,Support,https://endoflife.date/steamos
+strapi,Strapi,framework,Security Support,https://endoflife.date/strapi
+surface,Microsoft Surface,device,End of Servicing Date,https://endoflife.date/surface
+suse-linux-micro,SUSE Linux Micro,os,General Support,https://endoflife.date/suse-linux-micro
+suse-manager,SUSE Multi-Linux Manager,server-app,General Support,https://endoflife.date/suse-manager
+svelte,Svelte,framework,Security Support,https://endoflife.date/svelte
+sylius,Sylius,framework,Security Support,https://endoflife.date/sylius
+symfony,Symfony,framework,Security Support,https://endoflife.date/symfony
+tails,Tails,os,Security Support,https://endoflife.date/tails
+tailwind-css,Tailwind CSS,framework,Support,https://endoflife.date/tailwind-css
+tarantool,Tarantool,database,Support Status,https://endoflife.date/tarantool
+tarteaucitron,tarteaucitron,framework,Security Support,https://endoflife.date/tarteaucitron
+telegraf,Telegraf,server-app,Security Support,https://endoflife.date/telegraf
+teleport,Teleport,server-app,Security Support,https://endoflife.date/teleport
+terraform,Hashicorp Terraform,app,Security Support,https://endoflife.date/terraform
+thumbor,Thumbor,server-app,Security Support,https://endoflife.date/thumbor
+tls,TLS,standard,Security Support,https://endoflife.date/tls
+tomcat,Apache Tomcat,server-app,Security Support,https://endoflife.date/tomcat
+traefik,Traefik,server-app,Security Support,https://endoflife.date/traefik
+truenas,TrueNAS,os,Security Support,https://endoflife.date/truenas
+tvos,Apple tvOS,os,Service Status,https://endoflife.date/tvos
+twig,Twig,framework,Security Support,https://endoflife.date/twig
+typo3,TYPO3,server-app,Security Support,https://endoflife.date/typo3
+ubuntu,Ubuntu,os,Maintenance & Security Support,https://endoflife.date/ubuntu
+umbraco,Umbraco CMS,server-app,Security,https://endoflife.date/umbraco
+unity,Unity,app,Security Support,https://endoflife.date/unity
+unrealircd,UnrealIRCd,server-app,Security Support,https://endoflife.date/unrealircd
+valkey,Valkey,database,Extended Security Support,https://endoflife.date/valkey
+varnish,Varnish,server-app,Security Support,https://endoflife.date/varnish
+vcenter,VMware vCenter Server,app,General Support,https://endoflife.date/vcenter
+veeam-backup-and-replication,Veeam Backup & Replication,app,End of support,https://endoflife.date/veeam-backup-and-replication
+veeam-backup-for-microsoft-365,Veeam Backup for Microsoft 365,app,End of Support,https://endoflife.date/veeam-backup-for-microsoft-365
+veeam-one,Veeam ONE,app,End of support,https://endoflife.date/veeam-one
+vinyl-cache,Vinyl Cache,server-app,Security Support,https://endoflife.date/vinyl-cache
+virtualbox,VirtualBox,app,Maintenance support,https://endoflife.date/virtualbox
+visionos,Apple visionOS,os,Security Support,https://endoflife.date/visionos
+visual-cobol,Visual COBOL,lang,Support Status,https://endoflife.date/visual-cobol
+visual-studio,Microsoft Visual Studio,app,Active Support,https://endoflife.date/visual-studio
+vitess,Vitess,database,Support,https://endoflife.date/vitess
+vmware-cloud-foundation,VMware Cloud Foundation,server-app,General Support,https://endoflife.date/vmware-cloud-foundation
+vmware-harbor-registry,VMware Harbor Registry,server-app,End of general support,https://endoflife.date/vmware-harbor-registry
+vmware-srm,VMware Site Recovery Manager,server-app,General Support,https://endoflife.date/vmware-srm
+vue,Vue,framework,Security Support,https://endoflife.date/vue
+vuetify,Vuetify,framework,Security Support,https://endoflife.date/vuetify
+wagtail,Wagtail,framework,Security Support,https://endoflife.date/wagtail
+watchos,Apple watchOS,os,Security Support,https://endoflife.date/watchos
+weakforced,Weakforced,server-app,Security Support,https://endoflife.date/weakforced
+weechat,WeeChat,app,Active Support,https://endoflife.date/weechat
+windows,Microsoft Windows,os,Security Support,https://endoflife.date/windows
+windows-embedded,Microsoft Windows Embedded,os,Security Support,https://endoflife.date/windows-embedded
+windows-nano-server,Microsoft Nano Server,os,Security Support,https://endoflife.date/windows-nano-server
+windows-powershell,Microsoft Windows PowerShell,lang,Support Status,https://endoflife.date/windows-powershell
+windows-server,Microsoft Windows Server,os,Security Support,https://endoflife.date/windows-server
+windows-server-core,Microsoft Windows Server Core,os,Security Support,https://endoflife.date/windows-server-core
+wireshark,Wireshark,app,Security Support,https://endoflife.date/wireshark
+wordpress,WordPress,server-app,Security Support,https://endoflife.date/wordpress
+xcp-ng,XCP-ng,os,Support,https://endoflife.date/xcp-ng
+yarn,Yarn,app,Security Support,https://endoflife.date/yarn
+yocto,Yocto Project,os,Support Status,https://endoflife.date/yocto
+youtrack,YouTrack,server-app,Security Support,https://endoflife.date/youtrack
+zabbix,Zabbix,server-app,Security Support,https://endoflife.date/zabbix
+zentyal,Zentyal,os,Development Edition Support,https://endoflife.date/zentyal
+zerto,HPE Zerto,app,Critical Support,https://endoflife.date/zerto
+zookeeper,Apache ZooKeeper,server-app,Security Support,https://endoflife.date/zookeeper

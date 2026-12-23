@@ -1,0 +1,485 @@
+{
+  "name": "software-end-of-life",
+  "title": "Software and Device End-of-Life Dates",
+  "description": "When support ends for 9,600 versions of 490 products, from Windows and Python to iPhones. About 560 versions lose support in 2027, among them Windows Server 2016.",
+  "keywords": [
+    "end of life dates",
+    "software support lifecycle",
+    "eol dates",
+    "windows server 2016 end of support",
+    "python end of life",
+    "iphone support years",
+    "security updates",
+    "ubuntu 22.04 end of support"
+  ],
+  "licenses": [
+    {
+      "name": "MIT",
+      "title": "MIT License, copyright endoflife.date contributors",
+      "path": "https://github.com/endoflife-date/endoflife.date/blob/master/LICENSE"
+    },
+    {
+      "name": "CC-BY-4.0",
+      "title": "DataHub's compilation and documentation only; endoflife.date's data remains under the MIT License",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "endoflife.date, product data",
+      "path": "https://endoflife.date/"
+    }
+  ],
+  "upkeep": {
+    "mode": "living",
+    "refresh": "monthly",
+    "workflow": ".github/workflows/update.yml",
+    "maxLagDays": 60,
+    "gate": {
+      "minRows": 9418,
+      "maxKeyLoss": 0.02,
+      "resources": {
+        "versions": {
+          "key": [
+            "product_id",
+            "version_id"
+          ]
+        },
+        "products": {
+          "minRows": 470,
+          "key": "product_id"
+        }
+      }
+    }
+  },
+  "status": "monitored",
+  "resources": [
+    {
+      "path": "data/versions.csv",
+      "name": "versions",
+      "title": "Support dates by version",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "product",
+            "type": "string",
+            "description": "Product name.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "product_id",
+            "type": "string",
+            "description": "endoflife.date's short name for the product.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "category",
+            "type": "string",
+            "description": "Kind of product.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "version",
+            "type": "string",
+            "description": "Version or model, with endoflife.date's notes such as LTS (long-term support).",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "version_id",
+            "type": "string",
+            "description": "endoflife.date's short name for the version.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "released",
+            "type": "date",
+            "description": "Release date.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "support_ends",
+            "type": "date",
+            "description": "Last day of ordinary support, past or planned. Blank if there is no date."
+          },
+          {
+            "name": "years_of_support",
+            "type": "number",
+            "description": "Years from release to that day. Blank without a date, or if the date isn't after the release."
+          },
+          {
+            "name": "support_ended",
+            "type": "string",
+            "description": "yes if support had ended when we downloaded the data.",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "yes",
+                "no"
+              ]
+            }
+          },
+          {
+            "name": "long_term_support",
+            "type": "string",
+            "description": "yes for versions the maker supports for longer than usual.",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "yes",
+                "no"
+              ]
+            }
+          },
+          {
+            "name": "active_support_ends",
+            "type": "date",
+            "description": "Last day of full support, when the maker goes on with security fixes only. Mostly blank."
+          },
+          {
+            "name": "extended_support_ends",
+            "type": "date",
+            "description": "Last day of extra support, usually paid for. Mostly blank."
+          },
+          {
+            "name": "discontinued",
+            "type": "date",
+            "description": "For devices, the day sales stopped. Mostly blank."
+          },
+          {
+            "name": "latest_update",
+            "type": "string",
+            "description": "Newest update within the version."
+          },
+          {
+            "name": "latest_update_date",
+            "type": "date",
+            "description": "Date of that update."
+          }
+        ],
+        "primaryKey": [
+          "product_id",
+          "version_id"
+        ]
+      }
+    },
+    {
+      "path": "data/products.csv",
+      "name": "products",
+      "title": "Typical support by product",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "product",
+            "type": "string",
+            "description": "Product name.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "product_id",
+            "type": "string",
+            "description": "endoflife.date's short name for the product.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "category",
+            "type": "string",
+            "description": "Kind of product.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "versions",
+            "type": "integer",
+            "description": "Versions listed.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "versions_still_supported",
+            "type": "integer",
+            "description": "Versions still supported when we downloaded the data.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "versions_with_both_dates",
+            "type": "integer",
+            "description": "Versions with a release date and an end date, which the typical figure rests on.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "typical_years_of_support",
+            "type": "number",
+            "description": "Median years from release to the end of ordinary support: half the versions got longer, half shorter."
+          },
+          {
+            "name": "what_support_means",
+            "type": "string",
+            "description": "endoflife.date's name for the support that ends. Blank if it gives none."
+          },
+          {
+            "name": "page",
+            "type": "string",
+            "description": "The product's page on endoflife.date, with its sources.",
+            "constraints": {
+              "required": true
+            }
+          }
+        ],
+        "primaryKey": [
+          "product_id"
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "ending-in-2027",
+      "title": "Windows Server 2016, Python 3.11 and about 560 other versions lose support in 2027",
+      "description": "When ordinary support ends for 13 well-known versions and devices. After that date the maker usually stops fixing security holes for free. Some makers sell longer cover. Dates as listed on endoflife.date in December 2026; they can change.",
+      "resources": [
+        "versions"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 400,
+        "padding": {
+          "right": 70
+        },
+        "transform": [
+          {
+            "calculate": "datum.product_id + '/' + datum.version_id",
+            "as": "k"
+          },
+          {
+            "calculate": "datum.k === 'windows-server/2016' ? 'Windows Server 2016' : datum.k === 'samsung-mobile/galaxy-s22' ? 'Samsung Galaxy S22' : datum.k === 'ruby/3.3' ? 'Ruby 3.3' : datum.k === 'tomcat/9.0' ? 'Apache Tomcat 9' : datum.k === 'nodejs/22' ? 'Node.js 22' : datum.k === 'ubuntu/22.04' ? 'Ubuntu 22.04 LTS' : datum.k === 'pixel/6a' ? 'Google Pixel 6a' : datum.k === 'pixel/7' ? 'Google Pixel 7' : datum.k === 'mssqlserver/14.0' ? 'SQL Server 2017' : datum.k === 'windows/11-25h2-w' ? 'Windows 11 25H2 (Home, Pro)' : datum.k === 'python/3.11' ? 'Python 3.11' : datum.k === 'postgresql/15' ? 'PostgreSQL 15' : datum.k === 'php/8.3' ? 'PHP 8.3' : null",
+            "as": "item"
+          },
+          {
+            "filter": "isValid(datum.item)"
+          },
+          {
+            "calculate": "isDate(datum.support_ends) ? datum.support_ends : toDate(datum.support_ends)",
+            "as": "end"
+          },
+          {
+            "calculate": "utcFormat(datum.end, '%-d %b')",
+            "as": "lab"
+          },
+          {
+            "calculate": "time(datum.end)",
+            "as": "t"
+          }
+        ],
+        "encoding": {
+          "y": {
+            "field": "item",
+            "type": "nominal",
+            "title": null,
+            "sort": {
+              "field": "t",
+              "op": "min",
+              "order": "ascending"
+            },
+            "axis": {
+              "grid": true,
+              "labelLimit": 230,
+              "ticks": false
+            }
+          },
+          "x": {
+            "field": "end",
+            "type": "temporal",
+            "title": "Support ends, 2027",
+            "scale": {
+              "type": "utc",
+              "domainMin": {
+                "expr": "utc(2027,0,1)"
+              },
+              "nice": false
+            },
+            "axis": {
+              "format": "%b",
+              "tickCount": "month",
+              "grid": false
+            }
+          }
+        },
+        "layer": [
+          {
+            "mark": {
+              "type": "point",
+              "filled": true,
+              "size": 110,
+              "color": "#c2410c",
+              "opacity": 1
+            },
+            "encoding": {
+              "tooltip": [
+                {
+                  "field": "item",
+                  "title": "Version"
+                },
+                {
+                  "field": "end",
+                  "type": "temporal",
+                  "title": "Support ends",
+                  "format": "%-d %B %Y"
+                }
+              ]
+            }
+          },
+          {
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 10,
+              "fontSize": 12,
+              "color": "#374151"
+            },
+            "encoding": {
+              "text": {
+                "field": "lab"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "typical-support",
+      "title": "A Red Hat Enterprise Linux version gets 10 years of support. A Kubernetes version gets just over one",
+      "description": "Typical years from release to the end of ordinary support for 14 well-known products: half of each one's versions got longer, half shorter. *Apple gives no end dates in advance, so only iPhones that have already lost support count.",
+      "resources": [
+        "products"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": {
+          "step": 26
+        },
+        "transform": [
+          {
+            "calculate": "datum.product_id === 'rhel' ? 'Red Hat Enterprise Linux' : datum.product_id === 'msexchange' ? 'Microsoft Exchange Server' : datum.product_id === 'iphone' ? 'Apple iPhone*' : datum.product_id === 'postgresql' ? 'PostgreSQL' : datum.product_id === 'python' ? 'Python' : datum.product_id === 'pixel' ? 'Google Pixel' : datum.product_id === 'samsung-mobile' ? 'Samsung phones' : datum.product_id === 'ruby' ? 'Ruby' : datum.product_id === 'php' ? 'PHP' : datum.product_id === 'nodejs' ? 'Node.js' : datum.product_id === 'django' ? 'Django' : datum.product_id === 'kubernetes' ? 'Kubernetes' : datum.product_id === 'fedora' ? 'Fedora Linux' : datum.product_id === 'chrome' ? 'Google Chrome' : null",
+            "as": "item"
+          },
+          {
+            "filter": "isValid(datum.item)"
+          },
+          {
+            "calculate": "toNumber(datum.typical_years_of_support)",
+            "as": "yrs"
+          }
+        ],
+        "encoding": {
+          "y": {
+            "field": "item",
+            "type": "nominal",
+            "title": null,
+            "sort": {
+              "field": "yrs",
+              "op": "max",
+              "order": "descending"
+            },
+            "axis": {
+              "labelLimit": 230
+            }
+          },
+          "x": {
+            "field": "yrs",
+            "type": "quantitative",
+            "title": "Typical years of support",
+            "scale": {
+              "domain": [
+                0,
+                11
+              ],
+              "nice": false
+            },
+            "axis": {
+              "tickCount": 6
+            }
+          }
+        },
+        "layer": [
+          {
+            "mark": {
+              "type": "bar"
+            },
+            "encoding": {
+              "color": {
+                "condition": [
+                  {
+                    "test": "datum.product_id === 'rhel' || datum.product_id === 'kubernetes'",
+                    "value": "#2563eb"
+                  }
+                ],
+                "value": "#b6bcc6"
+              },
+              "tooltip": [
+                {
+                  "field": "item",
+                  "title": "Product"
+                },
+                {
+                  "field": "yrs",
+                  "type": "quantitative",
+                  "title": "Typical years"
+                },
+                {
+                  "field": "versions_with_both_dates",
+                  "title": "Versions counted"
+                }
+              ]
+            }
+          },
+          {
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 5,
+              "fontSize": 12.5,
+              "color": "#374151"
+            },
+            "encoding": {
+              "text": {
+                "field": "yrs",
+                "type": "quantitative",
+                "format": ".1f"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
