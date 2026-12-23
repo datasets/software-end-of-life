@@ -1,11 +1,13 @@
 # Fact sheet (excluded from DataHub sync)
 
-Run `python3 scripts/facts.py` to print these again. Retrieved 23 December 2026.
+Run `python3 scripts/facts.py` to print these again. Retrieved 23 December 2026. Makers' own dates checked for the versions in the first chart; Python, Ruby and Ubuntu give a month or an expected date. PHP: four years of support for each new version, https://www.php.net/supported-versions.php
 
 ```
 9618 versions | 490 products | still supported 1970 | no end date 1282
 support ends in {2023: 777, 2024: 855, 2025: 1010, 2026: 1102, 2027: 566, 2028: 235} | products with one in 2027 231
 2027 by kind {'server software': 199, 'online service': 113, 'device': 62, 'framework': 52, 'application': 49, 'operating system': 46, 'programming language': 23, 'database': 22} | Samsung phones 15
+under 365 days 3101 | no end date and already ended 552
+phones already out of support, median years {'iphone': 7.6, 'samsung-mobile': 3.8, 'pixel': 3.0}
 versions with both dates 8332 | median 1.5 | under one year 0.355
 median by kind {'framework': (1.1, 802), 'server software': (1.0, 3228), 'online service': (2.3, 391), 'programming language': (1.0, 479), 'operating system': (1.9, 1076), 'application': (0.8, 1083), 'database': (1.5, 424), 'device': (4.1, 843), 'standard': (4.35, 6)}
 rhel 10.0 of 7 | Maintenance Support

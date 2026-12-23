@@ -11,6 +11,10 @@ print("support ends in", {y: ends[str(y)] for y in range(2023, 2029)}, "| produc
 y27 = collections.Counter(v["category"] for v in V if v["support_ends"][:4] == "2027")
 print("2027 by kind", dict(y27.most_common()), "| Samsung phones", sum(v["product_id"] == "samsung-mobile" and v["support_ends"][:4] == "2027" for v in V))
 years = [float(v["years_of_support"]) for v in V if v["years_of_support"]]
+import datetime
+span = lambda v: (datetime.date.fromisoformat(v["support_ends"]) - datetime.date.fromisoformat(v["released"])).days
+print("under 365 days", sum(0 < span(v) < 365 for v in V if v["support_ends"]), "| no end date and already ended", sum(not v["support_ends"] and v["support_ended"] == "yes" for v in V))
+print("phones already out of support, median years", {k: round(statistics.median(span(v) / 365.25 for v in V if v["product_id"] == k and v["support_ended"] == "yes" and v["support_ends"]), 1) for k in ("iphone", "samsung-mobile", "pixel")})
 print("versions with both dates", len(years), "| median", statistics.median(years), "| under one year", round(sum(y < 1 for y in years) / len(years), 3))
 kind = collections.defaultdict(list)
 for v in V:

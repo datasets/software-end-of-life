@@ -1,7 +1,7 @@
 {
   "name": "software-end-of-life",
   "title": "Software and Device End-of-Life Dates",
-  "description": "When support ends for 9,600 versions of 490 products, from Windows and Python to iPhones. About 560 versions lose support in 2027, among them Windows Server 2016.",
+  "description": "When support ends for 9,600 versions of 490 products, from Windows and Python to iPhones. About 570 versions lose support in 2027, among them Windows Server 2016.",
   "keywords": [
     "end of life dates",
     "software support lifecycle",
@@ -114,7 +114,7 @@
           {
             "name": "support_ends",
             "type": "date",
-            "description": "Last day of ordinary support, past or planned. Blank if there is no date."
+            "description": "Last day of ordinary support, past or planned, as endoflife.date gives it. Some makers give only a month or an earliest date. Blank if there is no date."
           },
           {
             "name": "years_of_support",
@@ -263,7 +263,7 @@
     {
       "name": "ending-in-2027",
       "title": "Windows Server 2016, Python 3.11 and about 560 other versions lose support in 2027",
-      "description": "When ordinary support ends for 13 well-known versions and devices. After that date the maker usually stops fixing security holes for free. Some makers sell longer cover. Dates as listed on endoflife.date in December 2026; they can change.",
+      "description": "When ordinary support ends for 11 well-known versions. After that date the maker usually stops fixing security holes for free. Some makers offer longer cover. Dates as listed on endoflife.date in December 2026. They can change, and some makers give only the month.",
       "resources": [
         "versions"
       ],
@@ -280,7 +280,7 @@
             "as": "k"
           },
           {
-            "calculate": "datum.k === 'windows-server/2016' ? 'Windows Server 2016' : datum.k === 'samsung-mobile/galaxy-s22' ? 'Samsung Galaxy S22' : datum.k === 'ruby/3.3' ? 'Ruby 3.3' : datum.k === 'tomcat/9.0' ? 'Apache Tomcat 9' : datum.k === 'nodejs/22' ? 'Node.js 22' : datum.k === 'ubuntu/22.04' ? 'Ubuntu 22.04 LTS' : datum.k === 'pixel/6a' ? 'Google Pixel 6a' : datum.k === 'pixel/7' ? 'Google Pixel 7' : datum.k === 'mssqlserver/14.0' ? 'SQL Server 2017' : datum.k === 'windows/11-25h2-w' ? 'Windows 11 25H2 (Home, Pro)' : datum.k === 'python/3.11' ? 'Python 3.11' : datum.k === 'postgresql/15' ? 'PostgreSQL 15' : datum.k === 'php/8.3' ? 'PHP 8.3' : null",
+            "calculate": "datum.k === 'windows-server/2016' ? 'Windows Server 2016' : datum.k === 'samsung-mobile/galaxy-s22' ? 'Samsung Galaxy S22' : datum.k === 'ruby/3.3' ? 'Ruby 3.3' : datum.k === 'tomcat/9.0' ? 'Apache Tomcat 9.0' : datum.k === 'nodejs/22' ? 'Node.js 22' : datum.k === 'ubuntu/22.04' ? 'Ubuntu 22.04 LTS' : datum.k === 'mssqlserver/14.0' ? 'SQL Server 2017' : datum.k === 'windows/11-25h2-w' ? 'Windows 11 25H2 (Home, Pro)' : datum.k === 'python/3.11' ? 'Python 3.11' : datum.k === 'postgresql/15' ? 'PostgreSQL 15' : datum.k === 'php/8.3' ? 'PHP 8.3' : null",
             "as": "item"
           },
           {
@@ -291,7 +291,7 @@
             "as": "end"
           },
           {
-            "calculate": "utcFormat(datum.end, '%-d %b')",
+            "calculate": "(indexof(['python/3.11','ruby/3.3','ubuntu/22.04'], datum.k) >= 0 ? 'about ' : '') + utcFormat(datum.end, '%-d %b')",
             "as": "lab"
           },
           {
@@ -377,7 +377,7 @@
     {
       "name": "typical-support",
       "title": "A Red Hat Enterprise Linux version gets 10 years of support. A Kubernetes version gets just over one",
-      "description": "Typical years from release to the end of ordinary support for 14 well-known products: half of each one's versions got longer, half shorter. *Apple gives no end dates in advance, so only iPhones that have already lost support count.",
+      "description": "Typical years from release to the end of ordinary support for 11 well-known products: half of each one's versions get longer, half shorter. All versions with both dates count, including old ones and planned end dates.",
       "resources": [
         "products"
       ],
@@ -389,7 +389,7 @@
         },
         "transform": [
           {
-            "calculate": "datum.product_id === 'rhel' ? 'Red Hat Enterprise Linux' : datum.product_id === 'msexchange' ? 'Microsoft Exchange Server' : datum.product_id === 'iphone' ? 'Apple iPhone*' : datum.product_id === 'postgresql' ? 'PostgreSQL' : datum.product_id === 'python' ? 'Python' : datum.product_id === 'pixel' ? 'Google Pixel' : datum.product_id === 'samsung-mobile' ? 'Samsung phones' : datum.product_id === 'ruby' ? 'Ruby' : datum.product_id === 'php' ? 'PHP' : datum.product_id === 'nodejs' ? 'Node.js' : datum.product_id === 'django' ? 'Django' : datum.product_id === 'kubernetes' ? 'Kubernetes' : datum.product_id === 'fedora' ? 'Fedora Linux' : datum.product_id === 'chrome' ? 'Google Chrome' : null",
+            "calculate": "datum.product_id === 'rhel' ? 'Red Hat Enterprise Linux' : datum.product_id === 'msexchange' ? 'Microsoft Exchange Server' : datum.product_id === 'postgresql' ? 'PostgreSQL' : datum.product_id === 'python' ? 'Python' : datum.product_id === 'ruby' ? 'Ruby' : datum.product_id === 'php' ? 'PHP' : datum.product_id === 'nodejs' ? 'Node.js' : datum.product_id === 'django' ? 'Django' : datum.product_id === 'kubernetes' ? 'Kubernetes' : datum.product_id === 'fedora' ? 'Fedora Linux' : datum.product_id === 'chrome' ? 'Google Chrome' : null",
             "as": "item"
           },
           {
