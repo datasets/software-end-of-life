@@ -22,7 +22,7 @@ Kinds of product: server software, applications, operating systems, devices, fra
 - **Future dates can change, and some are approximate.** Some makers give only a month, or a time counted from the day of sale, where the site gives a day. Python, Ruby, Ubuntu and Google's Pixel phones are examples.
 - **Online services are in the list too,** and end differently. One in five of the dates in 2027 is for a service, such as a cloud database or an AI model. An AI model usually stops working when it is retired, and some of those dates are the earliest possible day, not a fixed one.
 - **"Support ends" doesn't mean the same for every product.** It is usually the end of free security fixes, and `what_support_means` gives the site's own label. Many makers sell longer cover: `extended_support_ends` has the date where the site lists one. For Windows Server 2016 that is January 2030.
-- **About 1,300 versions have no end date.** About half of those have already lost support. Some makers, such as Apple, don't announce an end date in advance. Versions without one are missing from the typical figures.
+- **About 1,300 versions have no end date.** More than 40% of those have already lost support. Some makers, such as Apple, don't announce an end date in advance. Versions without one are missing from the typical figures.
 - **The typical figures mix old and new versions.** PHP's is about three years, but new PHP versions now get four.
 - **Don't read the counts as a trend.** A product with many small versions counts many times, and the list has grown over the years.
 - **It isn't every product.** The site covers what its volunteers add.
